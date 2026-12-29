@@ -1,4 +1,4 @@
-# desplasador de offset para adaptacion de señal de una placa de potencia infineon "EVAL-M3-IM564" a una stm32g4
+# desplasador de offset tlv271 para adaptacion de señal de una placa de potencia infineon "EVAL-M3-IM564" a una stm32g4
 esta placa adapta una señal diferencial a una señal meramente positiva teniendo encuenta las modificaciones de la placa de origen y el slew rate para la frecuencia de la señal de salida
 para medir corriente
 ## formula del slew rate:
